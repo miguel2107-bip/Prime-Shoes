@@ -1,0 +1,375 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+  color: rgb(105, 27, 105);
+  background-color: black;
+  height: 70px;
+  padding: 0px 5%;
+
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  z-index: 1000;
+}
+
+ul{
+
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-weight: bold;
+}
+
+li:hover{
+    color: white;
+    cursor: pointer;
+}
+
+nav a{
+    text-decoration: none; /* tira o sublinhado */
+    color: inherit; /* usa a cor do pai (li/header) */
+}
+
+.inicio {
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    gap: 20px;
+
+    background-image: url(https://images.unsplash.com/photo-1646122244998-20579990557f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+    animation: trocaFundo 10s infinite;
+}
+
+.inicio h2{
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.inicio p{
+    font-size: 18px;
+    max-width: 600px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.inicio::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.5);
+}
+
+@keyframes trocaFundo {
+    0% {
+        background-image: url("https://images.unsplash.com/photo-1646122244998-20579990557f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    }
+    50% {
+        background-image: url("https://cdn.manualdohomem.com.br/?w=1000&h=685&key=aHR0cHM6Ly9tYW51YWxkb2hvbWVtbW9kZXJuby5jb20uYnI=&u=%2Ffiles%2F2019%2F05%2Ftenis-adidas-eqt-conheca-a-historia-e-modelos-de-um-dos-mais-famosos-sneakers-da-marca-tenis-adidas-eqt-conheca-a-historia-e-modelos-de-um-dos-mais-famosos-sneakers-da-marca-3.jpg");
+    }
+    100% {
+        background-image: url("https://images.unsplash.com/photo-1731132198530-e4b2dc51d511?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    }
+}
+
+.linha-sobre{
+    display: flex;
+    justify-content: center; /* centraliza o conjunto */
+    align-items: flex-start;
+
+    gap: 40px;
+
+    max-width: 1200px;
+    margin: 60px auto; /* centraliza na página */
+    padding-left: 300px;
+}
+
+/* SOBRE */
+
+.sobre{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.sobre-container{
+    width: 100%;
+    max-width: 800px;
+
+    background-color: #111;
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.sobre-container h2{
+    color: #a29bfe; 
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.sobre-container p{
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+/* CARDS SOBRE */
+
+.qualidades{
+    display: flex;
+    flex-wrap: wrap; /* 🔥 ESSENCIAL */
+    justify-content: center;
+    gap: 20px;
+}
+
+.qualidades .card{
+    background-color: #2d2d2d;
+    color: white;
+
+    padding: 20px;
+    width: 220px;
+
+    border-radius: 10px;
+    border: 1px solid #a29bfe;
+
+    text-align: center;
+}
+
+.qualidades .card:hover{
+    transform: scale(1.05);
+}
+
+/* ASIDE */
+
+.sidebar{
+    width: 240px;
+
+    background-color: #111;
+    color: white;
+
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 2px solid #6c5ce7;
+
+    height: fit-content;
+}
+
+.sidebar h3{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #6c5ce7;
+}
+
+.sidebar ul{
+    list-style: none;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.sidebar li{
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.sidebar li:hover{
+    color: #a29bfe;
+}
+
+.promo{
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.promo p{
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* PRODUTOS */
+
+.produtos{
+    padding: 60px 10%;
+}
+
+.produtos h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card{
+    width: 250px;
+    background-color: white;
+    border-radius: 15px;
+
+    padding: 15px;
+    text-align: left;
+
+    position: relative;
+
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.card h3{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.card p{
+    font-size: 14px;
+    color: #666;
+}
+
+.preco{
+    font-size: 18px;
+    font-weight: bold;
+    color: #6c5ce7;
+}
+
+.tag{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background-color: #a29bfe;
+    color: white;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* TABELA */
+
+.tabela{
+    margin: 60px auto;
+    max-width: 1000px;
+    padding: 0 5%;
+}
+
+.tabela h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #111;
+    color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th{
+    background-color: #6c5ce7;
+    padding: 15px;
+}
+
+td{
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: #1e1e1e;
+}
+
+/* FOOTER */
+
+.footer{
+    background-color: #111;
+    color: white;
+    margin-top: 60px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    padding: 40px 10%;
+    gap: 30px;
+}
+
+.footer-col{
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col h3,
+.footer-col h4{
+    color: #a29bfe;
+    margin-bottom: 15px;
+}
+
+.footer-col p{
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+.footer-col ul{
+    list-style: none;
+    display: block;
+}
+
+.footer-col li{
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.footer-col li:hover{
+    color: #a29bfe;
+}
+
+/* LINHA FINAL */
+
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    font-size: 14px;
+    color: #aaa;
+}
